@@ -1,0 +1,4 @@
+Model,Images,Load Time (s),Avg Inference (ms),Avg FPS,CPU Before (%),CPU After (%),RAM Before (%),RAM After (%)
+yolo11n.pt,6,0.0389,57.32,17.45,15.7,13.2,69.6,69.8
+yolo11s.pt,6,2.4986,105.2,9.51,21.4,16.0,70.3,70.4
+yolo11m.pt,6,4.8184,248.73,4.02,16.6,13.5,70.7,71.1

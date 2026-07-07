@@ -1,0 +1,4 @@
+Model,Images,Runs / Image,Load Time (s),Model Size (MB),Parameters,Avg Inference (ms),Min Inference (ms),Max Inference (ms),Std Dev (ms),Avg FPS,CPU Before (%),CPU After (%),RAM Before (%),RAM After (%)
+yolo11n.pt,6,5,0.0535,5.35,2624080,55.13,0.78,107.79,30.06,18.14,16.1,15.6,68.1,68.3
+yolo11s.pt,6,5,0.0646,18.42,9458752,127.76,0.98,237.31,69.64,7.83,14.4,16.3,68.7,69.1
+yolo11m.pt,6,5,0.1317,38.8,20114688,347.83,0.98,619.1,184.86,2.87,13.2,15.0,69.5,69.7
